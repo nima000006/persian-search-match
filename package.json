@@ -1,0 +1,36 @@
+{
+  "name": "persian-search-match",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs && tsc -p tsconfig.lib.json",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "test:browser": "node test/browser.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "esbuild": "^0.27.0",
+    "playwright-core": "^1.55.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/lib/index.d.ts",
+      "import": "./dist/lib/index.js"
+    }
+  },
+  "files": [
+    "dist/lib",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  }
+}
